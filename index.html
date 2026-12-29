@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RealYard Studio: realistic 3D assets for games</title>
+<meta name="description" content="RealYard Studio makes realistic 3D assets for games: props and machines with real-world materials.">
+<meta property="og:title" content="RealYard Studio">
+<meta property="og:description" content="Realistic 3D assets for games">
+<meta property="og:image" content="https://realyardstudio.github.io/img/social.jpg">
+<meta property="og:url" content="https://realyardstudio.github.io/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<link rel="preload" href="img/inter.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Inter;src:url(img/inter.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--ink:#14181f;--panel:#1c222b;--line:#323a46;--text:#eef1f4;--soft:#a9b4c1;--orange:#ff7a0a;--gut:clamp(20px,5vw,72px)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--ink);color:var(--text);font:17px/1.6 Inter,system-ui,sans-serif}
+img{display:block;width:100%;height:auto}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible{outline:3px solid var(--orange);outline-offset:4px}
+.wrap{max-width:1320px;margin:0 auto;padding:0 var(--gut)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;padding-top:26px;padding-bottom:26px}
+.name{font-size:21px;font-weight:500;letter-spacing:-.02em;text-decoration:none}
+.name b{font-weight:800}
+nav{display:flex;gap:26px;font-size:15px;color:var(--soft)}
+nav a{text-decoration:none}
+nav a:hover{color:var(--text)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(24px,5vw,80px);align-items:center;padding-top:clamp(24px,5vw,64px);padding-bottom:clamp(64px,9vw,128px)}
+h1{font-size:clamp(40px,6.2vw,84px);line-height:1.02;letter-spacing:-.035em;font-weight:800;margin:0 0 24px;text-wrap:balance}
+.lead{font-size:clamp(18px,1.6vw,21px);color:var(--soft);max-width:34em;margin:0}
+.hero img{max-width:460px;margin:0 auto}
+.product{border-top:1px solid var(--line);padding:clamp(56px,7vw,104px) 0}
+.head{display:grid;grid-template-columns:1.15fr .85fr;gap:20px clamp(24px,5vw,80px);align-items:end;margin-bottom:36px}
+h2{font-size:clamp(30px,3.8vw,52px);line-height:1.08;letter-spacing:-.03em;font-weight:800;margin:0;text-wrap:balance}
+.head p{margin:0;color:var(--soft)}
+.shots{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+.shots img,.big img{border-radius:4px;background:var(--panel)}
+.shots img{aspect-ratio:3/2;object-fit:cover}
+dl{display:grid;grid-template-columns:repeat(4,1fr);gap:24px 32px;margin:40px 0 0}
+dt{font-size:14px;color:var(--soft)}
+dd{margin:4px 0 0;font-weight:600;line-height:1.4}
+.note{font-size:14px;color:var(--soft);margin:32px 0 0;max-width:70ch}
+.unit{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(24px,5vw,80px);align-items:center}
+.unit .big img{aspect-ratio:4/5;object-fit:cover}
+.unit p{color:var(--soft);margin:20px 0 0}
+.unit dl{grid-template-columns:repeat(2,1fr)}
+.unit .shots{grid-template-columns:repeat(3,1fr);margin-top:36px}
+.unit .shots img{aspect-ratio:1}
+#contact{border-top:1px solid var(--line);padding:clamp(56px,7vw,104px) 0}
+#contact p{color:var(--soft);max-width:36em;margin:18px 0 28px}
+.mail{display:inline-block;font-size:clamp(20px,2.6vw,34px);font-weight:700;letter-spacing:-.02em;text-decoration-color:var(--orange);text-decoration-thickness:3px;text-underline-offset:8px;overflow-wrap:anywhere}
+.mail:hover{color:var(--orange)}
+footer{border-top:1px solid var(--line);padding:28px 0 44px;font-size:14px;color:var(--soft)}
+footer p{margin:0 0 6px}
+@media(max-width:860px){
+ .hero .wrap,.head,.unit{grid-template-columns:1fr}
+ .hero img{max-width:260px;margin:0}
+ .shots{grid-template-columns:1fr 1fr}
+ dl{grid-template-columns:1fr 1fr}
+}
+@media(max-width:420px){nav{gap:16px}.name{font-size:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+ <a class="name" href="#top" id="top">Real<b>Yard</b></a>
+ <nav><a href="#assets">Assets</a><a href="#contact">Contact</a></nav>
+</div></header>
+<main>
+<section class="hero"><div class="wrap">
+ <div><h1>Realistic 3D assets for games</h1>
+ <p class="lead">RealYard Studio makes props and machines with real-world materials: steel that looks brushed, concrete that looks poured, foam that slides off a car door. Our first assets are on their way to the Unity Asset Store.</p></div>
+ <img src="img/cube.webp" width="900" height="1035" alt="RealYard logo: a cube of brushed steel, concrete and graphite, joined by an orange letter Y">
+</div></section>
+
+<section class="product" id="assets"><div class="wrap">
+ <div class="head"><h2>Rollover Car Wash</h2>
+ <p>Park a car and start the wash with one call. The machine measures the car, leans its brushes along the windows and runs foam, brushes, rinse and drying.</p></div>
+ <div class="big"><img src="img/wash_cover.webp" width="1800" height="1200" alt="Rollover car wash brushing a red sports car covered in foam"></div>
+ <div class="shots">
+  <img loading="lazy" src="img/wash_s1_foam.webp" width="1200" height="800" alt="Car covered in thick white foam">
+  <img loading="lazy" src="img/wash_s3_brush.webp" width="1200" height="800" alt="Side brush pressed against the car">
+  <img loading="lazy" src="img/wash_s4_rinse.webp" width="1200" height="800" alt="Water rinsing the foam off">
+  <img loading="lazy" src="img/wash_s6_done.webp" width="1200" height="800" alt="Clean car leaving the machine">
+ </div>
+ <dl>
+  <div><dt>Engine</dt><dd>Unity, URP and Built-in</dd></div>
+  <div><dt>Textures</dt><dd>4K PBR</dd></div>
+  <div><dt>Detail levels</dt><dd>4 LODs</dd></div>
+  <div><dt>Car size</dt><dd>Up to 1.98 m high, 2.54 m wide</dd></div>
+ </dl>
+ <p class="note">Pictures captured in Unity. The red car and the wash hall are not part of the asset.</p>
+</div></section>
+
+<section class="product"><div class="wrap unit">
+ <div class="big"><img loading="lazy" src="img/unit_hero.webp" width="1100" height="1375" alt="Self-service pressure wash cabinet with control panel, hose and lance"></div>
+ <div><h2>Pressure Wash Unit</h2>
+ <p>A self-service wash cabinet in worn stainless steel, with a lit control panel, lance, hose and valves. One prefab with colliders, ready to place.</p>
+ <dl>
+  <div><dt>Engine</dt><dd>Unity, URP and Built-in</dd></div>
+  <div><dt>Textures</dt><dd>4K PBR</dd></div>
+  <div><dt>Detail levels</dt><dd>4 LODs</dd></div>
+  <div><dt>Triangles</dt><dd>57,628 down to 3,456</dd></div>
+ </dl>
+ <div class="shots">
+  <img loading="lazy" src="img/unit_panel.webp" width="900" height="660" alt="Close-up of the control panel">
+  <img loading="lazy" src="img/unit_valves.webp" width="900" height="975" alt="Close-up of the brass valves">
+  <img loading="lazy" src="img/unit_lance.webp" width="900" height="975" alt="Close-up of the lance in its holder">
+ </div>
+ <p class="note">Pictures rendered in Blender. The surroundings are not part of the asset.</p></div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+ <h2>Contact and support</h2>
+ <p>Questions about an asset, a bug, or something you would like us to make next? Write to us. For support, please include your Unity version and render pipeline.</p>
+ <a class="mail" href="mailto:benzoradamim@gmail.com">benzoradamim@gmail.com</a>
+</div></section>
+</main>
+<footer><div class="wrap">
+ <p>© 2026 RealYard Studio</p>
+ <p>Car in the pictures: <a href="https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept">Car Concept</a>, Khronos glTF Sample Assets, based on a public domain model by Unity Fan, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, modified. Surroundings: <a href="https://polyhaven.com">Poly Haven</a>, CC0. Typeface: <a href="https://github.com/rsms/inter">Inter</a>, SIL Open Font License.</p>
+</div></footer>
+</body>
+</html>
